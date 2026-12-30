@@ -51,6 +51,20 @@ body {
     color: #5f6368;
 }
 
+.apps-btn:focus-visible,
+.voice-btn:focus-visible,
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #4f8cff;
+    outline-offset: 3px;
+}
+
+.voice-btn:disabled {
+    cursor: wait;
+    opacity: 0.6;
+}
+
 .apps-btn {
     font-size: 1.8rem;
     line-height: 1;
@@ -209,6 +223,10 @@ button:hover {
 .chip:hover {
     background: #eaf1ff;
     transform: translateY(-1px);
+}
+
+.chip:focus-visible {
+    outline-color: #4f8cff;
 }
 
 .message {

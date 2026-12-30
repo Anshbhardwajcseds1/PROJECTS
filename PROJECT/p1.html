@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A@nyone Search</title>
+    <meta name="description" content="Search Wikipedia articles with WikiFind.">
+    <title>WikiFind | Search Wikipedia</title>
     <link rel="stylesheet" href="p1.css">
 </head>
 
@@ -27,21 +28,21 @@
             </div>
 
             <form class="search-box" id="searchForm">
-                <span class="search-icon">⌕</span>
-                <input type="text" id="searchInput" placeholder="Search anything..." autocomplete="off">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input type="search" id="searchInput" placeholder="Search anything..." aria-label="Search Wikipedia" autocomplete="off">
                 <button class="voice-btn" id="voiceBtn" type="button" aria-label="Voice search">🎙️</button>
                 <button id="searchBtn" type="submit">Search</button>
             </form>
 
-            <div class="quick-searches" aria-label="Quick searches">
-                <button type="button" class="chip">AI</button>
-                <button type="button" class="chip">JavaScript</button>
-                <button type="button" class="chip">Python</button>
-                <button type="button" class="chip">Design</button>
+            <div class="quick-searches" role="group" aria-label="Quick searches">
+                <button type="button" class="chip" data-query="AI">AI</button>
+                <button type="button" class="chip" data-query="JavaScript">JavaScript</button>
+                <button type="button" class="chip" data-query="Python">Python</button>
+                <button type="button" class="chip" data-query="Design">Design</button>
             </div>
 
-            <p id="message" class="message"></p>
-            <div id="results" class="results"></div>
+            <p id="message" class="message" role="status" aria-live="polite"></p>
+            <div id="results" class="results" aria-live="polite"></div>
         </main>
     </div>
 
