@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin login | MedLive 24/7</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="toast" class="toast" role="status"></div>
+<main class="narrow">
+<h1>MedLive admin</h1>
+<form id="adminLogin" class="panel">
+<label>Email<input name="email" type="email" autocomplete="username" required></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+<p class="error" id="formError" role="alert" hidden></p>
+<button class="btn">Log in</button>
+</form>
+</main>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+</body></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | MedLive 24/7</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="/"><span class="cross" aria-hidden="true"></span>MedLive 24/7</a><nav><a href="owner-login.html">Owner login</a></nav></header>
+<div id="toast" class="toast" role="status"></div>
+<main class="narrow">
+<h1>Register your pharmacy</h1>
+<form id="registerForm" class="panel">
+<fieldset id="account"><legend>Your account</legend>
+<label>Owner name<input name="ownerName" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="username" required></label>
+<label>Password (8 or more characters)<input name="password" type="password" minlength="8" autocomplete="new-password" required></label>
+<label>Confirm password<input name="confirm" type="password" autocomplete="new-password" required></label>
+<label class="check"><input type="checkbox" data-show> Show passwords</label>
+</fieldset>
+<fieldset><legend>Pharmacy details</legend><div id="fields"></div></fieldset>
+<p class="error" id="formError" role="alert" hidden></p>
+<button class="btn">Create account</button>
+</form>
+</main>
+<script src="js/auth.js"></script>
+</body></html>

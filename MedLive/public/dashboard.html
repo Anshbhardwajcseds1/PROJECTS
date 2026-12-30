@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | MedLive 24/7</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="/"><span class="cross" aria-hidden="true"></span>MedLive 24/7</a><nav><a href="/">Public site</a><button class="link" id="logout">Log out</button></nav></header>
+<div id="toast" class="toast" role="status"></div>
+<main class="dash" id="dash" hidden>
+<section class="panel wide">
+<p class="muted" id="owner"></p>
+<h1 id="title"></h1>
+<div id="info"></div>
+</section>
+<section class="panel" data-shop>
+<h2>Shop status</h2>
+<div class="toggle"><button type="button" id="openBtn">Open</button><button type="button" id="closeBtn">Closed</button></div>
+<form id="closeForm" hidden>
+<label>Closure note for customers (optional)<textarea name="note" maxlength="200"></textarea></label>
+<p class="muted">The shop stays closed until you switch it to Open.</p>
+<button class="btn red">Confirm closed</button>
+</form>
+</section>
+<section class="panel" data-shop>
+<h2>Temporary closure</h2>
+<form id="closureForm">
+<label>Closed from<input type="datetime-local" name="from" required></label>
+<label>Reopens on<input type="datetime-local" name="reopenAt" required></label>
+<label>Reason<select name="reason" required><option value="">Choose a reason</option><option>Wedding</option><option>Festival</option><option>Emergency</option><option>Stock Refill</option><option>Personal Work</option><option>Other</option></select></label>
+<label>Additional note<textarea name="note" maxlength="200"></textarea></label>
+<button class="btn">Save closure</button>
+</form>
+</section>
+<section class="panel wide">
+<h2 id="editTitle">Edit pharmacy details</h2>
+<form id="editForm"><div id="fields"></div><button class="btn" id="saveBtn">Save changes</button></form>
+</section>
+</main>
+<p class="loader" id="loader">Loading your dashboard…</p>
+<p class="error narrow" id="formError" role="alert" hidden></p>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+</body></html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owner login | MedLive 24/7</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="/"><span class="cross" aria-hidden="true"></span>MedLive 24/7</a><nav><a href="owner-register.html">Register</a></nav></header>
+<div id="toast" class="toast" role="status"></div>
+<main class="narrow">
+<h1>Owner login</h1>
+<form id="loginForm" class="panel">
+<label>Email<input name="email" type="email" autocomplete="username" required></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+<label class="check"><input type="checkbox" data-show> Show password</label>
+<p class="error" id="formError" role="alert" hidden></p>
+<button class="btn">Log in</button>
+<p>New here? <a href="owner-register.html">Register your pharmacy</a></p>
+</form>
+</main>
+<script src="js/auth.js"></script>
+</body></html>

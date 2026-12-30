@@ -1,6 +1,14 @@
 # Projects
 
-Small browser-based projects built with HTML, CSS, and JavaScript.
+Web projects ranging from browser-based interfaces to full-stack applications.
+
+## MedLive 24/7
+
+A full-stack pharmacy locator for finding nearby pharmacies, checking opening status, and managing pharmacy listings.
+
+- Project: [`MedLive/`](./MedLive/)
+- Stack: Node.js, Express, MongoDB, and Leaflet
+- Setup and run instructions: [`MedLive/README.md`](./MedLive/README.md)
 
 ## WikiFind
 

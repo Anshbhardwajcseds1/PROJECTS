@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedLive 24/7 | Find open pharmacies near you</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="/"><span class="cross" aria-hidden="true"></span>MedLive 24/7</a>
+    <nav><a href="#results">Pharmacies</a><a href="#map">Map</a><a href="owner-login.html">Owner login</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>Find Open Pharmacies Near You</h1>
+    <p>Check a shop's status before you travel.</p>
+    <form id="search" class="search">
+      <input id="q" type="search" maxlength="60" placeholder="Pharmacy name or area" aria-label="Pharmacy name or area">
+      <button class="btn">Search</button>
+      <button class="btn green" type="button" id="locate">Use my location</button>
+    </form>
+    <div class="filters">
+      <label><input type="checkbox" id="openNow"> Open now</label>
+      <label><input type="checkbox" id="verified247"> Verified 24/7</label>
+      <label>Within
+        <select id="radius">
+          <option value="5">5 km</option>
+          <option value="10" selected>10 km</option>
+          <option value="25">25 km</option>
+          <option value="100">100 km</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <main class="layout">
+    <section id="results" aria-live="polite">
+      <p id="summary" class="summary"></p>
+      <p id="error" class="error" hidden></p>
+      <div id="loader" class="loader" hidden>Loading pharmacies…</div>
+      <div id="list"></div>
+    </section>
+    <div id="map" aria-label="Map of pharmacies"></div>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

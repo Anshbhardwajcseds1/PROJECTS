@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | MedLive 24/7</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="toast" class="toast" role="status"></div>
+<div class="shell">
+<aside class="side">
+<strong class="logo"><span class="cross"></span>MedLive 24/7</strong>
+<a href="#overview">Overview</a><a href="#pharmacies">Pharmacies</a><a href="/">Public site</a>
+<button class="link" id="adminLogout">Log out</button>
+</aside>
+<main class="content">
+<p class="error" id="formError" role="alert" hidden></p>
+<h1 id="overview">Overview</h1>
+<div class="stats" id="stats">Loading…</div>
+<div class="charts" id="charts"></div>
+<h2 id="pharmacies">Pharmacies</h2>
+<form class="tools" id="filters">
+<input name="q" placeholder="Search by name" aria-label="Search by name">
+<select name="verification" aria-label="Verification"><option value="">All verification</option><option value="pending">Pending</option><option value="approved">Approved</option><option value="rejected">Rejected</option></select>
+<select name="status" aria-label="Shop status"><option value="">Open and closed</option><option value="open">Open</option><option value="closed">Closed</option></select>
+<button class="btn">Search</button>
+</form>
+<div class="table"><table>
+<thead><tr><th>Pharmacy</th><th>Owner</th><th>Address</th><th>Phone</th><th>License</th><th>24/7</th><th>Status</th><th>Verification</th><th>Registered</th><th></th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<div class="pager"><button class="btn ghost" id="prev">Previous</button><span id="pageInfo"></span><button class="btn ghost" id="next">Next</button></div>
+</main>
+</div>
+<dialog id="details"><div id="detailBody"></div></dialog>
+<dialog id="confirmBox"><form method="dialog">
+<h2 id="confirmText"></h2>
+<label id="reasonLabel">Rejection reason<textarea id="reason" minlength="3" maxlength="200"></textarea></label>
+<button class="btn" value="yes">Confirm</button> <button class="btn ghost" value="no" formnovalidate>Cancel</button>
+</form></dialog>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+</body></html>
